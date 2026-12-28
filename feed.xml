@@ -5,8 +5,19 @@
   <link href="https://hdiai.com/"/>
   <link rel="self" type="application/atom+xml" href="https://hdiai.com/feed.xml"/>
   <id>https://hdiai.com/</id>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <author><name>How Do I AI</name></author>
+  <entry>
+    <title>Before you leave a scheduled job alone</title>
+    <link href="https://hdiai.com/notes/before-you-leave-a-scheduled-job-alone/"/>
+    <id>https://hdiai.com/notes/before-you-leave-a-scheduled-job-alone/</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary type="text">What a scheduled AI job needs before you stop watching it: a line that says how each run ended, and something that reads that line.</summary>
+    <category term="automation"/>
+    <category term="scheduling"/>
+    <category term="monitoring"/>
+  </entry>
   <entry>
     <title>The context window: what your AI can see right now</title>
     <link href="https://hdiai.com/basics/the-context-window/"/>
