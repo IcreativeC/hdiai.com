@@ -5,8 +5,19 @@
   <link href="https://hdiai.com/"/>
   <link rel="self" type="application/atom+xml" href="https://hdiai.com/feed.xml"/>
   <id>https://hdiai.com/</id>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <author><name>How Do I AI</name></author>
+  <entry>
+    <title>When AI is wrong, and how I check</title>
+    <link href="https://hdiai.com/basics/when-it-is-wrong/"/>
+    <id>https://hdiai.com/basics/when-it-is-wrong/</id>
+    <published>2027-01-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary type="text">A model can give a fluent, sure-sounding answer that is invented, so I check any claim against a source the model did not write.</summary>
+    <category term="basics"/>
+    <category term="accuracy"/>
+    <category term="checking"/>
+  </entry>
   <entry>
     <title>What breaks first when you automate your own work</title>
     <link href="https://hdiai.com/notes/what-breaks-first-when-you-automate/"/>
